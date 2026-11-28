@@ -450,6 +450,24 @@
     "none"
    ],
    "built_at": "2026-11-26T10:28:57"
+  },
+  {
+   "rebuild": false,
+   "topic": "برند سامسونگ چطور از یه مغازه‌ی کوچیک شروع شد؟",
+   "video_id": "v2LXnecGJZM",
+   "short_ids": [
+    "SU2lsKpYO-Y"
+   ],
+   "publish_at": "2026-12-22T14:00:00Z",
+   "format": "tl",
+   "fmt": "countdown",
+   "music": "inspired",
+   "thumb_key": "تاریخچه سامسونگ",
+   "thumb": "none",
+   "short_thumbs": [
+    "none"
+   ],
+   "built_at": "2026-11-28T21:54:36"
   }
  ],
  "used_music": [
@@ -496,6 +514,7 @@
   "deliberate_thought",
   "clean_soul",
   "fluidscape",
-  "floating_cities"
+  "floating_cities",
+  "inspired"
  ]
 }
