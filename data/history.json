@@ -468,6 +468,24 @@
     "none"
    ],
    "built_at": "2026-11-28T21:54:36"
+  },
+  {
+   "rebuild": false,
+   "topic": "پولدارها چطور پولدارتر می‌شن؟",
+   "video_id": "EL2NaDO4AgU",
+   "short_ids": [
+    "KJ9LrMJDAd0"
+   ],
+   "publish_at": "2026-12-24T14:00:00Z",
+   "format": "tl",
+   "fmt": "whatif",
+   "music": "deliberate_thought",
+   "thumb_key": "ثروتمندها",
+   "thumb": "none",
+   "short_thumbs": [
+    "none"
+   ],
+   "built_at": "2026-11-29T03:12:38"
   }
  ],
  "used_music": [
@@ -515,6 +533,7 @@
   "clean_soul",
   "fluidscape",
   "floating_cities",
-  "inspired"
+  "inspired",
+  "deliberate_thought"
  ]
 }
