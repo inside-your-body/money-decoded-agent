@@ -486,6 +486,24 @@
     "none"
    ],
    "built_at": "2026-11-29T03:12:38"
+  },
+  {
+   "rebuild": false,
+   "topic": "پولدارها پولشون رو کجا خرج می‌کنن که ما نمی‌کنیم؟",
+   "video_id": "iXxFBFXIspo",
+   "short_ids": [
+    "QgGYbhkSVCo"
+   ],
+   "publish_at": "2026-12-26T14:00:00Z",
+   "format": "tl",
+   "fmt": "whatif",
+   "music": "clean_soul",
+   "thumb_key": "ثروت ثروتمندها",
+   "thumb": "none",
+   "short_thumbs": [
+    "none"
+   ],
+   "built_at": "2026-11-30T03:35:16"
   }
  ],
  "used_music": [
@@ -534,6 +552,7 @@
   "fluidscape",
   "floating_cities",
   "inspired",
-  "deliberate_thought"
+  "deliberate_thought",
+  "clean_soul"
  ]
 }
