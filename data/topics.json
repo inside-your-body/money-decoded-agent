@@ -377,7 +377,8 @@
   "angle": "owner-approved list (Nov 12) | shopping and the mind | simple everyday Persian, tied to the viewer's own life",
   "format": "timeline",
   "status": "todo",
-  "source": "user"
+  "source": "user",
+  "prepared": true
  },
  {
   "id": 77,
@@ -385,7 +386,8 @@
   "angle": "owner-approved list (Nov 12) | shopping and the mind - educational, never encourages gambling | simple everyday Persian, tied to the viewer's own life",
   "format": "timeline",
   "status": "todo",
-  "source": "user"
+  "source": "user",
+  "prepared": true
  },
  {
   "id": 78,
@@ -393,7 +395,400 @@
   "angle": "owner-approved list (Nov 12) | shopping and the mind - educational only | simple everyday Persian, tied to the viewer's own life",
   "format": "timeline",
   "status": "todo",
-  "source": "user"
+  "source": "user",
+  "prepared": true
+ },
+ {
+  "id": 79,
+  "title": "اگر پولت هر روز ۲ برابر بشه چی می‌شه؟",
+  "angle": "What-if hook: 'What If X grew Nx every day?' - same compounding idea as a thought experiment, told as a day-by-day count with daily-life amounts | stamps: روز اول > روز هفتم > روز سی‌ام > سال اول",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "What If Your Money Grew 10x Every Day?",
+   "views": 1010623,
+   "url": "https://youtu.be/ch7RZklvrjk"
+  },
+  "prepared": true
+ },
+ {
+  "id": 80,
+  "title": "اگه پول چاپ کنیم همه پولدار می‌شن؟",
+  "angle": "Curiosity-question hook: 'What happens if you try X?' with a mini experiment feel | stamps: صبح چاپ > ظهر خرید > هفته اول > سال اول",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "What Happens If You Try Printing Money? 😳",
+   "views": 11777260,
+   "url": "https://youtu.be/DCsZLoSelr4"
+  },
+  "prepared": true
+ },
+ {
+  "id": 81,
+  "title": "راز پشت پول نشون دادن: وقتی ثروتت رو به رخ می‌کشی",
+  "angle": "Consequence hook: 'This is what happens when you do X with money' - psychology of showing off wealth | stamps: روز اول > هفته اول > ماه اول > سال اول",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "This Is What Happens When You Show Off Your Money #shorts",
+   "views": 2388860,
+   "url": "https://youtu.be/XeF912r8nwQ"
+  }
+ },
+ {
+  "id": 82,
+  "title": "بانک‌ها با سپرده شما چطور پول درمیارن؟",
+  "angle": "Secret-reveal hook: 'This is how banks make money from your deposits and they don't want you to know' | stamps: لحظه واریز > همون روز > ماه اول > سال اول",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "This is how banks make money from your deposits, and they don't want you to know about this.",
+   "views": 1593075,
+   "url": "https://youtu.be/Bed186DXE2M"
+  }
+ },
+ {
+  "id": 83,
+  "title": "اگه دلار دیگه ارز جهانی نباشه چی می‌شه؟",
+  "angle": "What-if hook: 'What if the dollar stops being X' - relevant to the dollar obsession of Persian viewers | stamps: روز اول > هفته اول > سال اول > ده سال بعد",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "What if the US Dollar Stops Being the Global Currency?",
+   "views": 6070648,
+   "url": "https://youtu.be/Cl8gt0Om7UE"
+  }
+ },
+ {
+  "id": 84,
+  "title": "اگه دلار فردا سقوط کنه دنیا چی می‌شه؟",
+  "angle": "Hypothetical collapse hook: 'If X collapses tomorrow, the world won't be the same' - day-by-day consequences | stamps: صبح سقوط > ظهر > روز دوم > ماه اول",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "If the US Dollar Collapses Tomorrow… The World Won’t Be the Same 😳🌍",
+   "views": 249712,
+   "url": "https://youtu.be/vcZ4VzRF8VY"
+  }
+ },
+ {
+  "id": 85,
+  "title": "اگه دلار سقوط کنه کدوم کشورها اول نابود می‌شن؟",
+  "angle": "Ranking hook: 'If X collapses, these countries fall first' - countdown list | stamps: روز اول > هفته اول > ماه اول > سال اول",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "If The Dollar Collapses, These Countries Fall First",
+   "views": 677540,
+   "url": "https://youtu.be/TKOlvf_TY1E"
+  }
+ },
+ {
+  "id": 86,
+  "title": "اگه برند بریکس جای دلار رو بگیره چی می‌شه؟",
+  "angle": "What-if replacement hook: 'What if X replaces the dollar?' - global-currency story for Persian viewers | stamps: امروز > ۵ سال بعد > ۱۰ سال بعد",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "What If BRICS Replaces the U.S. Dollar?",
+   "views": 933721,
+   "url": "https://youtu.be/6z86MNOyOD8"
+  }
+ },
+ {
+  "id": 87,
+  "title": "چرا سود مرکب ما رو پولدار نمی‌کنه؟",
+  "angle": "Contrarian-question hook: 'Why aren't we all getting rich from X?' - myth busting on compound growth | stamps: سال اول > سال دهم > سال سی‌ام > سال چهلم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Why aren't we all getting rich from compound interest?",
+   "views": 2098422,
+   "url": "https://youtu.be/IwEVYlkopTY"
+  }
+ },
+ {
+  "id": 88,
+  "title": "پول ۲ هزار تومنی بیشتر از ۱۰ هزار تومنی؟ راز زمان",
+  "angle": "Counterintuitive comparison hook: 'Small amount beats big amount - HOW?' - time in the market over amount | stamps: سال اول > سال پنجم > سال بیستم > سال سی‌ام",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "2K ki SIP - 10K ki SIP se ZYADA - KAISE?",
+   "views": 19921749,
+   "url": "https://youtu.be/iQLLna9o_EY"
+  }
+ },
+ {
+  "id": 89,
+  "title": "چرا سرمایه‌گذاری ماهانه ما رو پولدار نمی‌کنه؟",
+  "angle": "Contrarian hook: 'Why X won't make you rich' - myth busting about regular monthly saving | stamps: ماه اول > سال پنجم > سال بیستم > سال سی‌ام",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Why SIPs Won't Make you Rich | #sip #compounding #shorts",
+   "views": 3756098,
+   "url": "https://youtu.be/1VvTDIx4h8U"
+  }
+ },
+ {
+  "id": 90,
+  "title": "اشتباه پولی که یه خانم با سود مرکب به سختی یاد گرفت",
+  "angle": "True case-story hook: 'She learned the hard way about X' - personal story with compounding | stamps: روز اول > سال پنجم > سال دهم > امروز",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "She Learned The Hard Way About Compounding Interest",
+   "views": 11599894,
+   "url": "https://youtu.be/o6Z2T-phenk"
+  }
+ },
+ {
+  "id": 91,
+  "title": "با ۵ کار ساده چطور پس‌انداز بدون بدهی بسازیم؟",
+  "angle": "Number-list hook: '5 frugal ways I save' - personal countdown of saving habits | stamps: ماه اول > ماه ششم > سال اول > سال پنجم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "5 frugal ways I save ($160,000 in debt)",
+   "views": 10503063,
+   "url": "https://youtu.be/rJJoMCFHKHk"
+  }
+ },
+ {
+  "id": 92,
+  "title": "ثروت واقعی چه شکلیه؟ فرق پولدار و ثروتمند",
+  "angle": "Redefinition hook: 'What TRUE WEALTH looks like' - rich vs wealthy | stamps: جوانی > میانسالی > بازنشستگی > پایان عمر",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "What TRUE WEALTH looks like... #wealth #rich #motivation #money",
+   "views": 5827115,
+   "url": "https://youtu.be/ZaASMfuHWz0"
+  }
+ },
+ {
+  "id": 93,
+  "title": "حقیقت تلخ پول که کسی بهت نمی‌گه",
+  "angle": "Harsh-truth hook: 'The harsh truth about money' - blunt reality of everyday money | stamps: حقوق اول > سال پنجم > سال بیستم > بازنشستگی",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "harsh truth 😢 #rajshamani #motivation #sadreality",
+   "views": 25500417,
+   "url": "https://youtu.be/l-e29BKBO80"
+  }
+ },
+ {
+  "id": 94,
+  "title": "مدرسه چی درباره پول بهمون یاد نداد؟",
+  "angle": "School-failed-you hook: 'What school failed to teach you about money' - escaping the rat race | stamps: مدرسه > اولین شغل > ۳۰ سالگی > ۵۰ سالگی",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Escaping the Rat Race: What School Failed to Teach You About Money.",
+   "views": 9345701,
+   "url": "https://youtu.be/9RJpIqD8MGg"
+  }
+ },
+ {
+  "id": 95,
+  "title": "از صفر چطور پولدار شویم؟ حقیقت نگفته درباره پول",
+  "angle": "Untold-truth hook: 'The untold truth about money: how to build wealth from nothing' - income story | stamps: روز اول > سال اول > سال پنجم > سال دهم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "The Untold Truth About Money: How to Build Wealth From Nothing.",
+   "views": 19480089,
+   "url": "https://youtu.be/6mRbDEtDoyA"
+  }
+ },
+ {
+  "id": 96,
+  "title": "برند ساب‌وی واقعاً چقدر پول درمیاره؟ حقیقت امتیاز",
+  "angle": "Brand-truth hook: 'The truth about owning a X franchise' - brand business model reveal | stamps: روز افتتاح > ماه اول > سال اول > سال پنجم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "The Truth About Owning a Subway Franchise",
+   "views": 3241225,
+   "url": "https://youtu.be/EyL3MBk4hnc"
+  }
+ },
+ {
+  "id": 97,
+  "title": "کل علم اقتصاد در ۲۰ دقیقه برای آدم‌های عادی",
+  "angle": "Compression hook: 'The entire X degree in 20 minutes' - everyday economics explainer | stamps: قدیم > قرن بیستم > امروز",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "The Entire Economics Degree in 20 Minutes",
+   "views": 3290647,
+   "url": "https://youtu.be/NngM_qdDMm8"
+  }
+ },
+ {
+  "id": 98,
+  "title": "وقتی اقتصاد رو بفهمی دیگه نمی‌شه فریبت داد",
+  "angle": "Empowerment hook: 'Once you understand X you can't be manipulated anymore' - everyday money psychology | stamps: قدم اول > قدم دوم > قدم سوم > دید نهایی",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Once You Understand Economics, You Can't Be MANIPULATED Anymore [PART #10]",
+   "views": 4617966,
+   "url": "https://youtu.be/zxVoCw3P1Gc"
+  }
+ },
+ {
+  "id": 99,
+  "title": "وقتی پول رو بفهمی دیگه پس‌اندازش نمی‌کنی!",
+  "angle": "Counterintuitive hook: 'Once you understand money you'll stop saving it' - savings losing value | stamps: سال اول > سال پنجم > سال دهم > سال بیستم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Once You Understand MONEY, You'll Stop Saving It [PART #1]",
+   "views": 4186104,
+   "url": "https://youtu.be/mnuOZcmoGD8"
+  }
+ },
+ {
+  "id": 100,
+  "title": "روانشناسی پول؛ چرا رفتار ما با پول منطقی نیست؟",
+  "angle": "Book-summary hook: 'The psychology of money' - why people behave irrationally with money | stamps: کودکی > جوانی > میانسالی > بازنشستگی",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "THE PSYCHOLOGY OF MONEY (BY MORGAN HOUSEL)",
+   "views": 5824907,
+   "url": "https://youtu.be/TJDcGv9OH4Q"
+  }
+ },
+ {
+  "id": 101,
+  "title": "۱۵ باور غلط فقیرها درباره پول",
+  "angle": "Number-list hook: '15 things poor people get wrong about money' - myth-busting countdown | stamps: باور اول > باور هفتم > باور پانزدهم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "15 Things Poor People Get WRONG About Money",
+   "views": 493958,
+   "url": "https://youtu.be/_6A9_X8q98o"
+  }
+ },
+ {
+  "id": 102,
+  "title": "چرا پولدارها با پولشون مثل ما رفتار نمی‌کنن؟",
+  "angle": "Insider hook: 'How to manage your money like the 1%' - how the rich think about money | stamps: حقوق ماه اول > سال پنجم > سال دهم > سال بیستم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "How To Manage Your Money Like The 1%",
+   "views": 8579420,
+   "url": "https://youtu.be/QThz1B8SHmc"
+  }
+ },
+ {
+  "id": 103,
+  "title": "این کارها با پولت رو بکنی هیچ‌وقت پولدار نمی‌شی",
+  "angle": "Warning hook: 'If you do this with your money you'll never be rich' - common money mistakes | stamps: حقوق اول > سال پنجم > سال بیستم > بازنشستگی",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "If You Do This With Your Money, You'll Never Be Rich",
+   "views": 5370927,
+   "url": "https://youtu.be/sPm9pynCS0k"
+  }
+ },
+ {
+  "id": 104,
+  "title": "چرا ثروتمندها اول پول خرج نمی‌کنن؟ ۲۰ قانون پول",
+  "angle": "Rules-list hook: 'The 20 rules of money' - countdown of habits of the rich | stamps: قانون اول > قانون دهم > قانون بیستم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "The 20 Rules of Money",
+   "views": 8127602,
+   "url": "https://youtu.be/D9cPAuZIigs"
+  }
+ },
+ {
+  "id": 105,
+  "title": "۲۰ خرج الکی که پولت رو هدر می‌دن",
+  "angle": "Waste-list hook: '20 things that are a complete waste of your money' - everyday spending countdown | stamps: خرج اول > خرج دهم > خرج بیستم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "20 Things That Are a Complete Waste of Your Money",
+   "views": 1751865,
+   "url": "https://youtu.be/NgFZH47Tjoo"
+  }
+ },
+ {
+  "id": 106,
+  "title": "اگه بقیه عمرت پولدار بشی چه حسی داره؟ حقیقت بعد از موفقیت",
+  "angle": "Aftermath hook: 'The truth about what happens after you make it' - psychology of success and money | stamps: روز موفقیت > سال اول > سال پنجم > سال دهم",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Nas Reveals the TRUTH About What Happens After You \"Make It\"",
+   "views": 3683115,
+   "url": "https://youtu.be/FEDVbFOawr4"
+  }
+ },
+ {
+  "id": 107,
+  "title": "چرا میلیاردرها وقتی پولدار شدن بازم کار می‌کنن؟",
+  "angle": "Curiosity hook: 'Why billionaires NEVER stop working even after huge wealth' - how the rich think | stamps: شروع کار > اولین میلیون > اولین میلیارد > امروز",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "Addicted to Money: Why Billionaires NEVER Stop Working Even After HUGE WEALTH #shorts",
+   "views": 4752827,
+   "url": "https://youtu.be/_-mBnTm5WW8"
+  }
+ },
+ {
+  "id": 108,
+  "title": "آیا حذف صفر از ریال اقتصاد ایران رو نجات می‌ده؟",
+  "angle": "Proven Persian myth-busting question: does cutting zeros from currency fix inflation? - explained with everyday prices | stamps: قبل از حذف صفر > روز تعویض > سال اول > ۵ سال بعد",
+  "format": "timeline",
+  "status": "todo",
+  "source": "viral",
+  "ref": {
+   "title": "آیا حذف صفر از ریال، اقتصاد ایران رو نجات می‌ده؟",
+   "views": 318676,
+   "url": "https://youtu.be/u4OfZ1fjQ6s"
+  }
  },
  {
   "id": 19,
