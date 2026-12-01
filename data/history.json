@@ -504,6 +504,24 @@
     "none"
    ],
    "built_at": "2026-11-30T03:35:16"
+  },
+  {
+   "rebuild": false,
+   "topic": "چرا بیشتر برنده‌های لاتاری دوباره فقیر می‌شن؟",
+   "video_id": "b8YPvjRFhys",
+   "short_ids": [
+    "B1KzAAoeXto"
+   ],
+   "publish_at": "2026-12-28T14:00:00Z",
+   "format": "tl",
+   "fmt": "myths",
+   "music": "fluidscape",
+   "thumb_key": "برنده‌های لاتاری",
+   "thumb": "none",
+   "short_thumbs": [
+    "none"
+   ],
+   "built_at": "2026-12-01T06:59:59"
   }
  ],
  "used_music": [
@@ -553,6 +571,7 @@
   "floating_cities",
   "inspired",
   "deliberate_thought",
-  "clean_soul"
+  "clean_soul",
+  "fluidscape"
  ]
 }
