@@ -444,78 +444,84 @@
   "title": "بانک‌ها با سپرده شما چطور پول درمیارن؟",
   "angle": "Secret-reveal hook: 'This is how banks make money from your deposits and they don't want you to know' | stamps: لحظه واریز > همون روز > ماه اول > سال اول",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "This is how banks make money from your deposits, and they don't want you to know about this.",
    "views": 1593075,
    "url": "https://youtu.be/Bed186DXE2M"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 83,
   "title": "اگه دلار دیگه ارز جهانی نباشه چی می‌شه؟",
   "angle": "What-if hook: 'What if the dollar stops being X' - relevant to the dollar obsession of Persian viewers | stamps: روز اول > هفته اول > سال اول > ده سال بعد",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "What if the US Dollar Stops Being the Global Currency?",
    "views": 6070648,
    "url": "https://youtu.be/Cl8gt0Om7UE"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 84,
   "title": "اگه دلار فردا سقوط کنه دنیا چی می‌شه؟",
   "angle": "Hypothetical collapse hook: 'If X collapses tomorrow, the world won't be the same' - day-by-day consequences | stamps: صبح سقوط > ظهر > روز دوم > ماه اول",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "If the US Dollar Collapses Tomorrow… The World Won’t Be the Same 😳🌍",
    "views": 249712,
    "url": "https://youtu.be/vcZ4VzRF8VY"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 85,
   "title": "اگه دلار سقوط کنه کدوم کشورها اول نابود می‌شن؟",
   "angle": "Ranking hook: 'If X collapses, these countries fall first' - countdown list | stamps: روز اول > هفته اول > ماه اول > سال اول",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "If The Dollar Collapses, These Countries Fall First",
    "views": 677540,
    "url": "https://youtu.be/TKOlvf_TY1E"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 86,
   "title": "اگه برند بریکس جای دلار رو بگیره چی می‌شه؟",
   "angle": "What-if replacement hook: 'What if X replaces the dollar?' - global-currency story for Persian viewers | stamps: امروز > ۵ سال بعد > ۱۰ سال بعد",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "What If BRICS Replaces the U.S. Dollar?",
    "views": 933721,
    "url": "https://youtu.be/6z86MNOyOD8"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 87,
   "title": "چرا سود مرکب ما رو پولدار نمی‌کنه؟",
   "angle": "Contrarian-question hook: 'Why aren't we all getting rich from X?' - myth busting on compound growth | stamps: سال اول > سال دهم > سال سی‌ام > سال چهلم",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "Why aren't we all getting rich from compound interest?",
    "views": 2098422,
    "url": "https://youtu.be/IwEVYlkopTY"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 88,
@@ -782,13 +788,14 @@
   "title": "آیا حذف صفر از ریال اقتصاد ایران رو نجات می‌ده؟",
   "angle": "Proven Persian myth-busting question: does cutting zeros from currency fix inflation? - explained with everyday prices | stamps: قبل از حذف صفر > روز تعویض > سال اول > ۵ سال بعد",
   "format": "timeline",
-  "status": "todo",
+  "status": "skipped",
   "source": "viral",
   "ref": {
    "title": "آیا حذف صفر از ریال، اقتصاد ایران رو نجات می‌ده؟",
    "views": 318676,
    "url": "https://youtu.be/u4OfZ1fjQ6s"
-  }
+  },
+  "skip_note": "Dec 3: political or a repeat of an earlier video -> not voiced"
  },
  {
   "id": 19,
